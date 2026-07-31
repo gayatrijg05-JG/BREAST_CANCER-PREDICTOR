@@ -44,7 +44,7 @@ LOGISTIC_REGRESSION/
 
 1. Clone this repository
    ```bash
-   git clone https://github.com/gayatrijg05-JG/BREAST_CANCER-PREDICTOR
+   git clone https://github.com/gayatrijg05-JG/BREAST_CANCER-PRDICTOR.git
    cd BREAST_CANCER-PREDICTOR
    ```
 
